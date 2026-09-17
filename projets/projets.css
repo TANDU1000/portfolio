@@ -1,0 +1,475 @@
+
+/* =========================================================
+   1. RÉINITIALISATION
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   2. STYLE GÉNÉRAL
+   ========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   3. VARIABLES
+   ========================================================= */
+
+:root {
+    --background: #0f172a;
+    --background-secondary: #1e293b;
+    --primary: #00adb5;
+    --primary-dark: #008c93;
+    --text: #ffffff;
+    --text-secondary: #cbd5e1;
+    --border: #334155;
+}
+
+
+/* =========================================================
+   4. LIENS
+   ========================================================= */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================================
+   5. HEADER
+   ========================================================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgba(15, 23, 42, 0.95);
+
+    z-index: 1000;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   6. NAVIGATION
+   ========================================================= */
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   7. MENU MOBILE
+   ========================================================= */
+
+.menu-icon {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   8. SECTION PROJETS
+   ========================================================= */
+
+.projets {
+    min-height: 100vh;
+
+    padding: 150px 8% 100px;
+
+    background-color: var(--background-secondary);
+}
+
+
+/* =========================================================
+   9. TITRE
+   ========================================================= */
+
+.section-title {
+    text-align: center;
+
+    font-size: 40px;
+
+    margin-bottom: 20px;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   10. DESCRIPTION DE LA SECTION
+   ========================================================= */
+
+.section-description {
+    max-width: 700px;
+
+    margin: 0 auto 60px;
+
+    text-align: center;
+
+    color: var(--text-secondary);
+
+    line-height: 1.7;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   11. CONTENEUR DES PROJETS
+   ========================================================= */
+
+.projets-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 35px;
+}
+
+
+/* =========================================================
+   12. CARTE PROJET
+   ========================================================= */
+
+.projet-card {
+    background-color: var(--background);
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+
+/* Effet au survol */
+
+.projet-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--primary);
+
+    box-shadow: 0 15px 35px rgba(0, 173, 181, 0.2);
+}
+
+
+/* =========================================================
+   13. IMAGE DU PROJET
+   ========================================================= */
+
+.projet-image {
+    width: 100%;
+
+    height: 250px;
+
+    overflow: hidden;
+
+    background-color: #020617;
+}
+
+
+.projet-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.4s;
+}
+
+
+/* Zoom de l'image au survol */
+
+.projet-card:hover .projet-image img {
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   14. CONTENU DE LA CARTE
+   ========================================================= */
+
+.projet-content {
+    padding: 25px;
+}
+
+
+/* =========================================================
+   15. CATÉGORIE
+   ========================================================= */
+
+.projet-category {
+    display: inline-block;
+
+    color: var(--primary);
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   16. TITRE DU PROJET
+   ========================================================= */
+
+.projet-content h3 {
+    font-size: 24px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   17. DESCRIPTION DU PROJET
+   ========================================================= */
+
+.projet-content p {
+    color: var(--text-secondary);
+
+    line-height: 1.7;
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   18. TECHNOLOGIES
+   ========================================================= */
+
+.projet-technologies {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 25px;
+}
+
+
+.projet-technologies span {
+    padding: 6px 12px;
+
+    background-color: var(--background-secondary);
+
+    border: 1px solid var(--border);
+
+    border-radius: 20px;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   19. BOUTON
+   ========================================================= */
+
+.projet-btn {
+    display: inline-block;
+
+    padding: 11px 20px;
+
+    background-color: var(--primary);
+
+    color: #ffffff;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.projet-btn:hover {
+    background-color: var(--primary-dark);
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   20. FOOTER
+   ========================================================= */
+
+.footer {
+    padding: 25px 8%;
+
+    text-align: center;
+
+    background-color: #020617;
+
+    color: var(--text-secondary);
+}
+
+
+/* =========================================================
+   21. TABLETTE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .projets-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   22. MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .projets {
+        padding: 130px 5% 80px;
+    }
+
+
+    /* Titre */
+
+    .section-title {
+        font-size: 32px;
+    }
+
+
+    /* Menu */
+
+    .menu-icon {
+        display: block;
+    }
+
+
+    .navbar {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background-color: var(--background);
+
+        display: none;
+
+        flex-direction: column;
+
+        padding: 20px;
+
+        gap: 20px;
+
+        text-align: center;
+    }
+
+
+    .navbar.active {
+        display: flex;
+    }
+
+
+    /* Description */
+
+    .section-description {
+        margin-bottom: 40px;
+    }
+
+
+    /* Cartes */
+
+    .projets-container {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+
+    /* Images */
+
+    .projet-image {
+        height: 220px;
+    }
+
+
+    /* Contenu */
+
+    .projet-content {
+        padding: 20px;
+    }
+
+
+    .projet-content h3 {
+        font-size: 22px;
+    }
+
+}
+

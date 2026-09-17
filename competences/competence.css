@@ -1,0 +1,344 @@
+
+/* =========================================================
+   1. RÉINITIALISATION DU STYLE
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   2. STYLE GÉNÉRAL
+   ========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   3. VARIABLES
+   ========================================================= */
+
+:root {
+    --background: #0f172a;
+    --background-secondary: #1e293b;
+    --primary: #00adb5;
+    --primary-dark: #008c93;
+    --text: #ffffff;
+    --text-secondary: #cbd5e1;
+    --border: #334155;
+}
+
+
+/* =========================================================
+   4. LIENS
+   ========================================================= */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================================
+   5. HEADER
+   ========================================================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgba(15, 23, 42, 0.95);
+
+    z-index: 1000;
+
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   6. NAVIGATION
+   ========================================================= */
+
+.navbar {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   7. ICÔNE MENU MOBILE
+   ========================================================= */
+
+.menu-icon {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   8. SECTION COMPÉTENCES
+   ========================================================= */
+
+.competence {
+    min-height: 100vh;
+
+    padding: 150px 8% 100px;
+
+    background-color: var(--background);
+}
+
+
+/* =========================================================
+   9. TITRE DE LA SECTION
+   ========================================================= */
+
+.section-title {
+    text-align: center;
+
+    font-size: 40px;
+
+    margin-bottom: 60px;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   10. CONTENEUR DES COMPÉTENCES
+   ========================================================= */
+
+.competence-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+
+/* =========================================================
+   11. CARTE DE COMPÉTENCE
+   ========================================================= */
+
+.competence-card {
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background-color: var(--background-secondary);
+
+    border: 1px solid var(--border);
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+
+/* Effet au survol */
+
+.competence-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--primary);
+
+    box-shadow: 0 10px 30px rgba(0, 173, 181, 0.2);
+}
+
+
+/* =========================================================
+   12. ICÔNES
+   ========================================================= */
+
+.competence-card i {
+    font-size: 55px;
+
+    color: var(--primary);
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   13. TITRE DES COMPÉTENCES
+   ========================================================= */
+
+.competence-card h3 {
+    font-size: 24px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   14. DESCRIPTION
+   ========================================================= */
+
+.competence-card p {
+    color: var(--text-secondary);
+
+    line-height: 1.7;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   15. FOOTER
+   ========================================================= */
+
+.footer {
+    padding: 25px 8%;
+
+    text-align: center;
+
+    background-color: #020617;
+
+    color: var(--text-secondary);
+}
+
+
+/* =========================================================
+   16. TABLETTE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .competence-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   17. MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .competence {
+        padding: 130px 5% 80px;
+    }
+
+
+    /* Titre */
+
+    .section-title {
+        font-size: 32px;
+
+        margin-bottom: 40px;
+    }
+
+
+    /* Icône du menu */
+
+    .menu-icon {
+        display: block;
+    }
+
+
+    /* Navigation mobile */
+
+    .navbar {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background-color: var(--background);
+
+        display: none;
+
+        flex-direction: column;
+
+        padding: 20px;
+
+        gap: 20px;
+
+        text-align: center;
+    }
+
+
+    /* Menu ouvert */
+
+    .navbar.active {
+        display: flex;
+    }
+
+
+    /* Compétences une colonne */
+
+    .competence-container {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+
+    /* Cartes */
+
+    .competence-card {
+        padding: 30px 20px;
+    }
+
+
+    /* Icônes */
+
+    .competence-card i {
+        font-size: 50px;
+    }
+
+}
+

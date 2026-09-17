@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- ==================================================
+         INFORMATIONS GÉNÉRALES DE LA PAGE
+         ================================================== -->
+
+    <!-- Permet d'utiliser correctement les caractères accentués -->
+    <meta charset="UTF-8">
+
+    <!-- Permet au site de s'adapter aux téléphones, tablettes et ordinateurs -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Description de la page pour les moteurs de recherche -->
+    <meta name="description" content="Portfolio professionnel de Jeancy Tandu, développeur web.">
+
+    <!-- Titre qui apparaît dans l'onglet du navigateur -->
+    <title>Jeancy Tandu | Développeur Web</title>
+
+
+    <!-- ==================================================
+         FONT AWESOME
+         Permet d'utiliser les icônes du portfolio
+         ================================================== -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- ==================================================
+         FICHIER CSS
+         Notre design sera écrit dans style.css
+         ================================================== -->
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- ==================================================
+         EN-TÊTE DU SITE
+         ================================================== -->
+
+    <header class="header">
+
+        <!-- Logo / nom du développeur -->
+        <a href="index.html" class="logo">
+            Jeancy<span>Tandu</span>
+        </a>
+
+
+        <!-- ==================================================
+             MENU DE NAVIGATION
+             ================================================== -->
+
+        <nav class="navbar">
+
+            <!-- Lien vers la section Accueil -->
+            <a href="index.html" class="active">Accueil</a>
+
+            <!-- Lien vers la section À propos -->
+            <a href="a propos/apropos.html">À propos</a>
+
+            <!-- Lien vers la section Compétences -->
+            <a href="competences/competence.html">Compétences</a>
+
+            <!-- Lien vers la section Projets -->
+            <a href="projets/projets.html">Projets</a>
+
+            <!-- Lien vers la section Contact -->
+            <a href="contacts/contacts.html">Contact</a>
+
+        </nav>
+
+
+        <!-- ==================================================
+             BOUTON DU MENU MOBILE
+             Il sera utilisé plus tard avec JavaScript
+             ================================================== -->
+
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </header>
+
+
+
+    <!-- ==================================================
+         SECTION ACCUEIL
+         Première section visible lorsqu'on arrive sur le site
+         ================================================== -->
+
+    <section class="accueil" id="accueil">
+
+        <div class="accueil-content">
+
+            <!-- Petit texte d'introduction -->
+            <p class="intro">
+                Bonjour, je suis
+            </p>
+
+
+            <!-- Nom -->
+            <h1>
+                Jeancy Tandu
+            </h1>
+
+
+            <!-- Profession -->
+            <h2>
+                Développeur <span>Web</span>
+            </h2>
+
+
+            <!-- Présentation courte -->
+            <p>
+                Je crée des sites web, des applications web,
+                mobiles et Desktop modernes et fonctionnelles.
+            </p>
+
+
+            <!-- Bouton permettant d'aller vers les projets -->
+            <a href="projets/projets.html" class="btn">
+                Voir mes projets
+            </a>
+
+        </div>
+
+
+        <!-- Image ou photo de profil -->
+        <div class="accueil-image">
+
+            <!-- Nous ajouterons notre vraie photo plus tard -->
+            <img src="images/profil.jpg"
+                 alt="Photo de Jeancy Tandu">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         SECTION À PROPOS
+         Présentation personnelle et professionnelle
+         ================================================== -->
+
+    <section class="apropos" id="apropos">
+
+        <!-- Titre de la section -->
+        <h2 class="section-title">
+            À propos de <span>moi</span>
+        </h2>
+
+
+        <div class="apropos-content">
+
+            <!-- Sous-titre -->
+            <h3>
+                Développeur Web
+            </h3>
+
+
+            <!-- Description -->
+            <p>
+                Je suis Jeancy Tandu, passionné par le développement
+                web et la création d'applications.
+            </p>
+
+            <p>
+                Mon objectif est de concevoir des solutions modernes,
+                simples, rapides et adaptées aux besoins des utilisateurs.
+            </p>
+
+
+            <!-- Bouton pour lire davantage -->
+            <a href="contacts/contacts.html" class="btn">
+                Me contacter
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         SECTION COMPÉTENCES
+         Les technologies que nous maîtrisons
+         ================================================== -->
+
+    <section class="competences" id="competences">
+
+        <!-- Titre de la section -->
+        <h2 class="section-title">
+            Mes <span>compétences</span>
+        </h2>
+
+
+        <!-- Conteneur de toutes les compétences -->
+        <div class="competences-container">
+
+
+            <!-- =========================
+                 COMPÉTENCE : HTML
+                 ========================= -->
+
+            <div class="competence-box">
+
+                <i class="fa-brands fa-html5"></i>
+
+                <h3>
+                    HTML
+                </h3>
+
+                <p>
+                    Création de la structure des pages web.
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 COMPÉTENCE : CSS
+                 ========================= -->
+
+            <div class="competence-box">
+
+                <i class="fa-brands fa-css3-alt"></i>
+
+                <h3>
+                    CSS
+                </h3>
+
+                <p>
+                    Mise en forme et design des interfaces web.
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 COMPÉTENCE : JAVASCRIPT
+                 ========================= -->
+
+            <div class="competence-box">
+
+                <i class="fa-brands fa-js"></i>
+
+                <h3>
+                    JavaScript
+                </h3>
+
+                <p>
+                    Création d'interactions et de fonctionnalités
+                    dynamiques.
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 COMPÉTENCE : REACT
+                 ========================= -->
+
+            <div class="competence-box">
+
+                <i class="fa-brands fa-react"></i>
+
+                <h3>
+                    React
+                </h3>
+
+                <p>
+                    Création d'interfaces web modernes avec React.
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 COMPÉTENCE : NODE.JS
+                 ========================= -->
+
+            <div class="competence-box">
+
+                <i class="fa-brands fa-node-js"></i>
+
+                <h3>
+                    Node.js
+                </h3>
+
+                <p>
+                    Développement côté serveur avec JavaScript.
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 COMPÉTENCE : MYSQL
+                 ========================= -->
+
+            <div class="competence-box">
+
+                <i class="fa-solid fa-database"></i>
+
+                <h3>
+                    MySQL
+                </h3>
+
+                <p>
+                    Gestion et organisation des bases de données.
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 COMPÉTENCE : PHP
+                 ========================= -->
+
+            <div class="competence-box">
+
+                <i class="fa-brands fa-php"></i>
+
+                <h3>
+                    PHP
+                </h3>
+
+                <p>
+                    Développement d'applications web côté serveur.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         SECTION PROJETS
+         Présentation des différents types de projets
+         ================================================== -->
+
+    <section class="projets" id="projets">
+
+        <!-- Titre de la section -->
+        <h2 class="section-title">
+            Mes <span>projets</span>
+        </h2>
+
+
+        <div class="projets-container">
+
+
+            <!-- =========================
+                 PROJET : SITES WEB
+                 ========================= -->
+
+            <div class="projet-box">
+
+                <i class="fa-solid fa-globe"></i>
+
+                <h3>
+                    Sites Web
+                </h3>
+
+                <p>
+                    Création de sites web modernes,
+                    responsives et professionnels.
+                </p>
+
+                <a href="projets/projets.html" class="btn">
+                    Voir plus
+                </a>
+
+            </div>
+
+
+            <!-- =========================
+                 PROJET : APPLICATIONS WEB
+                 ========================= -->
+
+            <div class="projet-box">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>
+                    Applications Web
+                </h3>
+
+                <p>
+                    Développement d'applications web
+                    interactives et fonctionnelles.
+                </p>
+
+                <a href="projets/projets.html" class="btn">
+                    Voir plus
+                </a>
+
+            </div>
+
+
+            <!-- =========================
+                 PROJET : APPLICATIONS MOBILES
+                 ========================= -->
+
+            <div class="projet-box">
+
+                <i class="fa-solid fa-mobile-screen-button"></i>
+
+                <h3>
+                    Applications Mobiles
+                </h3>
+
+                <p>
+                    Création d'applications adaptées
+                    aux appareils mobiles.
+                </p>
+
+                <a href="projets/projets.html" class="btn">
+                    Voir plus
+                </a>
+
+            </div>
+
+
+            <!-- =========================
+                 PROJET : APPLICATIONS DESKTOP
+                 ========================= -->
+
+            <div class="projet-box">
+
+                <i class="fa-solid fa-desktop"></i>
+
+                <h3>
+                    Applications Desktop
+                </h3>
+
+                <p>
+                    Développement d'applications
+                    destinées aux ordinateurs.
+                </p>
+
+                <a href="projets/projets.html" class="btn">
+                    Voir plus
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         SECTION CONTACT
+         Moyens de contact
+         ================================================== -->
+
+    <section class="contact" id="contact">
+
+        <!-- Titre de la section -->
+        <h2 class="section-title">
+            Me <span>contacter</span>
+        </h2>
+
+
+        <div class="contact-container">
+
+
+            <!-- =========================
+                 WHATSAPP
+                 ========================= -->
+
+            <a href="https://wa.me/243817842621" target="_blank" class="contact-item">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                <span>
+                    WhatsApp
+                </span>
+
+            </a>
+
+
+            <!-- =========================
+                 FACEBOOK
+                 ========================= -->
+
+            <a href="https://web.facebook.com/jeancy.tandu.1" class="contact-item">
+
+                <i class="fa-brands fa-facebook"></i>
+
+                <span>
+                    Facebook
+                </span>
+
+            </a>
+
+
+            <!-- =========================
+                 EMAIL
+                 ========================= -->
+
+            <a href="mailto:jeancytandu4@gmail.com"
+               class="contact-item">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <span>
+                    Email
+                </span>
+
+            </a>
+
+
+            <!-- =========================
+                 TÉLÉPHONE
+                 ========================= -->
+
+            <a href="tel:+243817842621"
+               class="contact-item">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    Téléphone
+                </span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==================================================
+         PIED DE PAGE
+         ================================================== -->
+
+    <footer class="footer">
+
+        <!-- Copyright -->
+        <p>
+            © 2026 Jeancy Tandu. Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+
+    <!-- ==================================================
+         FICHIER JAVASCRIPT
+         Notre JavaScript sera ajouté dans script.js
+         ================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,499 @@
+
+/* =========================================================
+   1. RÉINITIALISATION DU STYLE
+   ========================================================= */
+
+/* Supprime les marges et espacements par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Défilement fluide */
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Style général de la page */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Couleur de fond principale */
+    background-color: #0f172a;
+
+    /* Couleur principale du texte */
+    color: #ffffff;
+
+    /* Évite le débordement horizontal */
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   2. VARIABLES CSS
+   ========================================================= */
+
+:root {
+    --background: #0f172a;
+    --background-secondary: #1e293b;
+
+    --primary: #00adb5;
+    --primary-dark: #008c93;
+
+    --text: #ffffff;
+    --text-secondary: #cbd5e1;
+
+    --border: #334155;
+}
+
+
+/* =========================================================
+   3. STYLE GÉNÉRAL DES LIENS
+   ========================================================= */
+
+a {
+    /* Supprime le soulignement */
+    text-decoration: none;
+
+    /* Utilise la couleur du texte */
+    color: inherit;
+}
+
+
+/* =========================================================
+   4. EN-TÊTE / HEADER
+   ========================================================= */
+
+.header {
+    /* Le header reste visible pendant le défilement */
+    position: fixed;
+
+    /* Position */
+    top: 0;
+    left: 0;
+
+    /* Toute la largeur */
+    width: 100%;
+
+    /* Espacement intérieur */
+    padding: 20px 8%;
+
+    /* Organisation horizontale */
+    display: flex;
+
+    /* Espace entre logo et menu */
+    justify-content: space-between;
+
+    /* Centre verticalement */
+    align-items: center;
+
+    /* Fond */
+    background-color: rgba(15, 23, 42, 0.95);
+
+    /* Place le header au-dessus */
+    z-index: 1000;
+
+    /* Bordure */
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* =========================================================
+   5. LOGO
+   ========================================================= */
+
+.logo {
+    /* Taille du logo */
+    font-size: 26px;
+
+    /* Texte en gras */
+    font-weight: bold;
+}
+
+
+/* Partie colorée du logo */
+.logo span {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   6. MENU DE NAVIGATION
+   ========================================================= */
+
+.navbar {
+    /* Affiche les liens horizontalement */
+    display: flex;
+
+    /* Espacement entre les liens */
+    gap: 30px;
+}
+
+
+/* Liens du menu */
+.navbar a {
+    /* Taille du texte */
+    font-size: 16px;
+
+    /* Animation */
+    transition: 0.3s;
+}
+
+
+/* Effet au survol et lien actif */
+.navbar a:hover,
+.navbar a.active {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   7. ICÔNE DU MENU MOBILE
+   ========================================================= */
+
+.menu-icon {
+    /* Cachée sur ordinateur */
+    display: none;
+
+    /* Taille */
+    font-size: 25px;
+
+    /* Curseur */
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   8. SECTION À PROPOS
+   ========================================================= */
+
+.apropos {
+    /* Hauteur minimale */
+    min-height: 100vh;
+
+    /* Espacement intérieur */
+    padding: 150px 8% 100px;
+
+    /* Fond secondaire */
+    background-color: var(--background-secondary);
+}
+
+
+/* =========================================================
+   9. TITRE DE LA SECTION
+   ========================================================= */
+
+.section-title {
+    /* Centre le titre */
+    text-align: center;
+
+    /* Taille */
+    font-size: 40px;
+
+    /* Marge en dessous */
+    margin-bottom: 60px;
+}
+
+
+/* Partie colorée du titre */
+.section-title span {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   10. CONTENU À PROPOS
+   ========================================================= */
+
+.apropos-content {
+    /* Affichage en deux colonnes */
+    display: flex;
+
+    /* Centre verticalement */
+    align-items: center;
+
+    /* Espace entre image et texte */
+    justify-content: center;
+
+    /* Espacement */
+    gap: 70px;
+
+    /* Largeur maximale */
+    max-width: 1100px;
+
+    /* Centre le contenu */
+    margin: auto;
+}
+
+
+/* =========================================================
+   11. IMAGE DE PROFIL
+   ========================================================= */
+
+.apropos-image {
+    /* Partie réservée à l'image */
+    flex: 1;
+
+    /* Centre l'image */
+    display: flex;
+
+    justify-content: center;
+}
+
+
+/* Image */
+.apropos-image img {
+    /* Dimensions */
+    width: 320px;
+    height: 320px;
+
+    /* Forme ronde */
+    border-radius: 50%;
+
+    /* Garde les proportions */
+    object-fit: cover;
+
+    /* Bordure turquoise */
+    border: 5px solid var(--primary);
+
+    /* Ombre */
+    box-shadow: 0 0 30px rgba(0, 173, 181, 0.4);
+}
+
+
+/* =========================================================
+   12. TEXTE À PROPOS
+   ========================================================= */
+
+.apropos-text {
+    /* Partie texte */
+    flex: 1;
+}
+
+
+/* Nom */
+.apropos-text h3 {
+    /* Taille */
+    font-size: 36px;
+
+    /* Marge */
+    margin-bottom: 10px;
+}
+
+
+/* Profession */
+.apropos-text h4 {
+    /* Taille */
+    font-size: 25px;
+
+    /* Marge */
+    margin-bottom: 25px;
+
+    /* Couleur */
+    color: var(--text);
+}
+
+
+/* Partie colorée de la profession */
+.apropos-text h4 span {
+    color: var(--primary);
+}
+
+
+/* Paragraphes */
+.apropos-text p {
+    /* Couleur */
+    color: var(--text-secondary);
+
+    /* Hauteur entre les lignes */
+    line-height: 1.8;
+
+    /* Marge */
+    margin-bottom: 18px;
+
+    /* Taille */
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   13. BOUTON
+   ========================================================= */
+
+.btn {
+    /* Permet de gérer le padding */
+    display: inline-block;
+
+    /* Espacement intérieur */
+    padding: 12px 25px;
+
+    /* Couleur */
+    background-color: var(--primary);
+
+    /* Texte */
+    color: #ffffff;
+
+    /* Coins arrondis */
+    border-radius: 6px;
+
+    /* Texte en gras */
+    font-weight: bold;
+
+    /* Marge supérieure */
+    margin-top: 10px;
+
+    /* Animation */
+    transition: 0.3s;
+}
+
+
+/* Effet au survol */
+.btn:hover {
+    /* Couleur plus sombre */
+    background-color: var(--primary-dark);
+
+    /* Déplacement */
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   14. FOOTER
+   ========================================================= */
+
+.footer {
+    /* Espacement */
+    padding: 25px 8%;
+
+    /* Centre le texte */
+    text-align: center;
+
+    /* Fond */
+    background-color: #020617;
+
+    /* Couleur du texte */
+    color: var(--text-secondary);
+}
+
+
+/* =========================================================
+   15. RESPONSIVE - TABLETTES
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    /* Réduit l'espace entre les éléments */
+    .apropos-content {
+        gap: 40px;
+    }
+
+
+    /* Réduit l'image */
+    .apropos-image img {
+        width: 270px;
+        height: 270px;
+    }
+
+
+    /* Réduit le nom */
+    .apropos-text h3 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* =========================================================
+   16. RESPONSIVE - TÉLÉPHONES
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    /* Réduit l'espace des sections */
+    .apropos {
+        padding: 130px 5% 80px;
+    }
+
+
+    /* Réduit le titre */
+    .section-title {
+        font-size: 32px;
+
+        margin-bottom: 40px;
+    }
+
+
+    /* Affiche l'icône du menu */
+    .menu-icon {
+        display: block;
+    }
+
+
+    /* Menu mobile */
+    .navbar {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        background-color: var(--background);
+
+        display: none;
+
+        flex-direction: column;
+
+        padding: 20px;
+
+        gap: 20px;
+
+        text-align: center;
+    }
+
+
+    /* Affiche le menu lorsque JavaScript
+       ajoute la classe active */
+    .navbar.active {
+        display: flex;
+    }
+
+
+    /* Contenu en colonne */
+    .apropos-content {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 40px;
+    }
+
+
+    /* Réduit l'image */
+    .apropos-image img {
+        width: 230px;
+        height: 230px;
+    }
+
+
+    /* Réduit le nom */
+    .apropos-text h3 {
+        font-size: 30px;
+    }
+
+
+    /* Réduit le titre professionnel */
+    .apropos-text h4 {
+        font-size: 22px;
+    }
+
+
+    /* Centre le bouton */
+    .btn {
+        margin-top: 10px;
+    }
+
+}
